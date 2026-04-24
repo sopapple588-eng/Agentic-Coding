@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>霓虹俄羅斯方塊</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="left-panel">
+            <div class="stats-box">
+                <h2>分數</h2>
+                <p id="score">0</p>
+            </div>
+            <div class="stats-box">
+                <h2>消除行數</h2>
+                <p id="lines">0</p>
+            </div>
+        </div>
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="300" height="600"></canvas>
+            <div id="gameOverScreen" class="overlay hidden">
+                <h2>遊戲結束</h2>
+                <button id="restartBtn">重新開始</button>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="next-box">
+                <h2>下一個</h2>
+                <canvas id="nextCanvas" width="120" height="120"></canvas>
+            </div>
+            <div class="controls-box">
+                <h2>控制說明</h2>
+                <ul>
+                    <li><span>↑</span> : 旋轉</li>
+                    <li><span>Z / X</span> : 左/右旋轉</li>
+                    <li><span>← / →</span> : 左右移動</li>
+                    <li><span>↓</span> : 軟降落</li>
+                    <li><span>Space</span> : 硬降落</li>
+                </ul>
+            </div>
+            <button id="startBtn">開始遊戲</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
